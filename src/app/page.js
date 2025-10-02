@@ -75,7 +75,6 @@ export default function Page() {
           <Project />
 
         {/* Footer */}
-        <Footer />
       </div>
   );
 }
