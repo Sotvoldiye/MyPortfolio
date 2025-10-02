@@ -20,10 +20,10 @@ export default function Page() {
             </h3>
             <div className="mt-4 ">
               <h2 className="text-xl sm:text-2xl font-bold">
-                Hi 👋 I'm Sotvoldiyev Ulugbek
+                Hi 👋 I&apos;m Sotvoldiyev Ulugbek
               </h2>
               <p className="text-gray-600 mt-2 text-sm sm:text-base">
-                I'm a Junior Frontend Developer striving to create modern,
+                I&apos;m a Junior Frontend Developer striving to create modern,
                 responsive, and user-friendly websites. I am proficient in
                 React, Next.js, and JavaScript, and I have a passion for
                 learning and improving every day.
