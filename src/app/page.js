@@ -1,103 +1,81 @@
+import Footer from "@/components/Footer";
+import Project from "@/components/Project";
+import Skills from "@/components/Skills";
+import TopNavbar from "@/components/topNavbar";
 import Image from "next/image";
+import Link from "next/link";
+import React from "react";
 
-export default function Home() {
+export default function Page() {
   return (
-    <div className="font-sans grid grid-rows-[20px_1fr_20px] items-center justify-items-center min-h-screen p-8 pb-20 gap-16 sm:p-20">
-      <main className="flex flex-col gap-[32px] row-start-2 items-center sm:items-start">
-        <Image
-          className="dark:invert"
-          src="/next.svg"
-          alt="Next.js logo"
-          width={180}
-          height={38}
-          priority
-        />
-        <ol className="font-mono list-inside list-decimal text-sm/6 text-center sm:text-left">
-          <li className="mb-2 tracking-[-.01em]">
-            Get started by editing{" "}
-            <code className="bg-black/[.05] dark:bg-white/[.06] font-mono font-semibold px-1 py-0.5 rounded">
-              src/app/page.js
-            </code>
-            .
-          </li>
-          <li className="tracking-[-.01em]">
-            Save and see your changes instantly.
-          </li>
-        </ol>
+      <div className="w-full max-w-2xl flex flex-col items-center justify-center mt-2">
+        {/* Navbar */}
 
-        <div className="flex gap-4 items-center flex-col sm:flex-row">
-          <a
-            className="rounded-full border border-solid border-transparent transition-colors flex items-center justify-center bg-foreground text-background gap-2 hover:bg-[#383838] dark:hover:bg-[#ccc] font-medium text-sm sm:text-base h-10 sm:h-12 px-4 sm:px-5 sm:w-auto"
-            href="https://vercel.com/new?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
+        {/* Hero Section */}
+        <div className="flex flex-1 flex-col sm:flex-row gap-8 items-center justify-between mt-6 mb-6 w-full max-w-5xl">
+          {/* Left Content */}
+          <section className="flex-1 max-w-md  sm:text-left px-2">
+            <h3 className="text-2xl sm:text-3xl font-semibold">
+              Frontend Developer
+            </h3>
+            <div className="mt-4 ">
+              <h2 className="text-xl sm:text-2xl font-bold">
+                Hi 👋 I'm Sotvoldiyev Ulugbek
+              </h2>
+              <p className="text-gray-600 mt-2 text-sm sm:text-base">
+                I'm a Junior Frontend Developer striving to create modern,
+                responsive, and user-friendly websites. I am proficient in
+                React, Next.js, and JavaScript, and I have a passion for
+                learning and improving every day.
+              </p>
+            </div>
+
+            {/* About Button */}
+            <div className="mt-6">
+              <Link
+                href={"/about"}
+                className="relative px-6 py-3 w-48 text-white cursor-pointer 
+                overflow-hidden transition-all duration-300 bg-[#718bb6] flex items-center justify-center group"
+              >
+                <span className="relative z-10 text-center transition-all duration-300 group-hover:tracking-[2px]">
+                  About Me
+                </span>
+
+                {/* ::before */}
+                <span
+                  className="absolute inset-0 border border-white/50 opacity-0 
+                  scale-x-[0.1] group-hover:opacity-100 group-hover:scale-x-100 
+                  transition-all duration-300"
+                ></span>
+
+                {/* ::after */}
+                <span
+                  className="absolute inset-0 bg-white/10 transition-all duration-300 
+                  group-hover:opacity-0 group-hover:scale-x-[0.1]"
+                ></span>
+              </Link>
+            </div>
+          </section>
+
+          {/* Avatar */}
+          <div className="flex-shrink-0">
             <Image
-              className="dark:invert"
-              src="/vercel.svg"
-              alt="Vercel logomark"
-              width={20}
-              height={20}
+              src="/image/avatar.jpg"
+              alt="My Avatar"
+              width={220}
+              height={220}
+              className="rounded-full shadow-lg object-cover"
             />
-            Deploy now
-          </a>
-          <a
-            className="rounded-full border border-solid border-black/[.08] dark:border-white/[.145] transition-colors flex items-center justify-center hover:bg-[#f2f2f2] dark:hover:bg-[#1a1a1a] hover:border-transparent font-medium text-sm sm:text-base h-10 sm:h-12 px-4 sm:px-5 w-full sm:w-auto md:w-[158px]"
-            href="https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Read our docs
-          </a>
+          </div>
         </div>
-      </main>
-      <footer className="row-start-3 flex gap-[24px] flex-wrap items-center justify-center">
-        <a
-          className="flex items-center gap-2 hover:underline hover:underline-offset-4"
-          href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          <Image
-            aria-hidden
-            src="/file.svg"
-            alt="File icon"
-            width={16}
-            height={16}
-          />
-          Learn
-        </a>
-        <a
-          className="flex items-center gap-2 hover:underline hover:underline-offset-4"
-          href="https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          <Image
-            aria-hidden
-            src="/window.svg"
-            alt="Window icon"
-            width={16}
-            height={16}
-          />
-          Examples
-        </a>
-        <a
-          className="flex items-center gap-2 hover:underline hover:underline-offset-4"
-          href="https://nextjs.org?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          <Image
-            aria-hidden
-            src="/globe.svg"
-            alt="Globe icon"
-            width={16}
-            height={16}
-          />
-          Go to nextjs.org →
-        </a>
-      </footer>
-    </div>
+
+        {/* Skills & Projects */}
+      
+          <Skills />
+          <Project />
+
+        {/* Footer */}
+        <Footer />
+      </div>
   );
 }
