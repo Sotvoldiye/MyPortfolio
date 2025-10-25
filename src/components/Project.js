@@ -34,7 +34,7 @@ export default function Project() {
   return (
     <div className="w-full mb-4 px-4">
       <h2 className="text-xl mb-4">Projects</h2>
-      <div className="flex flex-col sm:flex-row items-center justify-between gap-3">
+      <div className="grid grid-rows-2 grid-cols-2 sm:grid sm:grid-cols-3 items-center justify-between gap-3">
         <Card className="" sx={{ maxWidth: 245, boxShadow: 4 }}>
           <CardHeader
             avatar={
@@ -174,6 +174,50 @@ export default function Project() {
               forecasts for different cities. Stands out with its minimalistic
               design and fast access to accurate weather data.
             </Typography>
+          </CardContent>
+        </Card>
+           <Card className="" sx={{ maxWidth: 245, boxShadow: 4 }}>
+          <CardHeader
+            avatar={
+              <Avatar
+                sx={{ bgcolor: '#377CD1', fontFamily: "monospace" }}
+                aria-label="recipe"
+              >
+                LA
+              </Avatar>
+            }
+            action={
+              <Link href="https://logistar-academy.vercel.app/">
+                {" "}
+                <IconButton aria-label="settings">
+                  <ArrowOutwardIcon />{" "}
+                </IconButton>
+              </Link>
+            }
+            title={"Logistar"}
+            subheader={"Academy erp system"}
+            titleTypographyProps={{ sx: { fontFamily: "monospace" } }}
+            subheaderTypographyProps={{ sx: { fontFamily: "monospace" } }}
+          />
+          <CardMedia
+            component="img"
+            height="194"
+            image="/image/logistarAc.jpg"
+            alt="Finance"
+          />
+          <CardContent>
+            <Typography
+              variant="body2"
+              sx={{
+                color: "text.secondary",
+                fontFamily: "monospace",
+                display: "-webkit-box",
+                WebkitLineClamp: 8, // faqat 3 qator chiqadi
+                WebkitBoxOrient: "vertical",
+                overflow: "hidden",
+              }}
+            >
+            Students can track their grades online, complete assignments, and update their personal information.    </Typography>
           </CardContent>
         </Card>
       </div>
