@@ -176,11 +176,11 @@ export default function Project() {
             </Typography>
           </CardContent>
         </Card>
-           <Card className="" sx={{ maxWidth: 245, boxShadow: 4 }}>
+        <Card className="" sx={{ maxWidth: 245, boxShadow: 4 }}>
           <CardHeader
             avatar={
               <Avatar
-                sx={{ bgcolor: '#377CD1', fontFamily: "monospace" }}
+                sx={{ bgcolor: "#377CD1", fontFamily: "monospace" }}
                 aria-label="recipe"
               >
                 LA
@@ -217,10 +217,12 @@ export default function Project() {
                 overflow: "hidden",
               }}
             >
-            Students can track their grades online, complete assignments, and update their personal information.</Typography>
-          </CardContent>
+              Students can track their grades online, complete assignments, and
+              update their personal information.
+            </Typography>
+          </CardContent> 
         </Card>
-      </div>;
+      </div>
     </div>
   );
 }
