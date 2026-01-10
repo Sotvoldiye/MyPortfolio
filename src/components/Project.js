@@ -217,10 +217,10 @@ export default function Project() {
                 overflow: "hidden",
               }}
             >
-            Students can track their grades online, complete assignments, and update their personal information.    </Typography>
+            Students can track their grades online, complete assignments, and update their personal information.</Typography>
           </CardContent>
         </Card>
-      </div>
+      </div>;
     </div>
   );
 }
