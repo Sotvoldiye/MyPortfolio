@@ -187,7 +187,7 @@ export default function Project() {
               </Avatar>
             }
             action={
-              <Link href="https://logistar-academy.vercel.app/">
+              <Link href="https://logistar.uz/">
                 {" "}
                 <IconButton aria-label="settings">
                   <ArrowOutwardIcon />{" "}
