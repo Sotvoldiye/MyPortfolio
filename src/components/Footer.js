@@ -26,7 +26,7 @@ export default function Footer() {
           <div className="flex items-center gap-2 text-sky-600 dark:text-sky-400 font-medium mb-1">
             <FaTelegram /> <span>Telegram</span>
           </div>
-          <p className="font-mono">@Sotvoldiyev2</p>
+          <p className="font-mono">@Ulugbek_Sotvoldiyev</p>
         </div>
       </div>
     </footer>
