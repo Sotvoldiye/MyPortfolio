@@ -8,7 +8,7 @@ import React from "react";
 
 export default function Page() {
   return (
-      <div className="w-full max-w-2xl flex flex-col items-center justify-center mt-2">
+      <div className="w-full max-w-2xl flex flex-col items-center justify-center mt-2 ">
         {/* Navbar */}
 
         {/* Hero Section */}

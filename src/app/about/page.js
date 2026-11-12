@@ -6,10 +6,10 @@ import Footer from "@/components/Footer";
 export default function About() {
   return (
       
-           <div className="flex flex-1 flex-col sm:flex-row gap-8 items-center justify-between mt-6 mb-6 w-full max-w-5xl">
+           <div className="flex flex-1 flex-col sm:flex-row gap-8 items-center justify-between mt-6 mb-6 w-full max-w-5xl  ">
                 {/* Left side - text */}
           <section className="max-w-xl font-mono">
-            <h1 className="text-3xl font-bold mb-4 text-gray-800 dark:text-gray-100">
+            <h1 className="text-3xl font-bold mb-4  dark:text-gray-100">
               About Me
             </h1>
             <p className="text-gray-700 dark:text-gray-300 leading-relaxed mb-6">
